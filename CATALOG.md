@@ -7,7 +7,7 @@
 | [`competitive-landscape`](skills/wshobson/competitive-landscape) | Analyze competition, identify differentiation opportunities, and develop winning market positioning strategies using Porter's Five Forces, B… | wshobson |
 | [`content-research-writer`](https://github.com/ComposioHQ/awesome-claude-skills/tree/be2a406907db/content-research-writer) | Assists in writing high-quality content by conducting research, adding citations, improving hooks, iterating on outlines, and providing real… | composio ↗ |
 | [`defi-protocol-templates`](skills/wshobson/defi-protocol-templates) | Implement DeFi protocols with production-ready templates for staking, AMMs, governance, and flash loans. Use when building decentralized fin… | wshobson |
-| [`doc-coauthoring`](https://github.com/anthropics/skills/tree/2c5958ecac7c/skills/doc-coauthoring) | Guide users through a structured workflow for co-authoring documentation. Use when user wants to write documentation, proposals, technical s… | anthropic ↗ |
+| [`doc-coauthoring`](https://github.com/anthropics/skills/tree/1780c5e5a552/skills/doc-coauthoring) | Guide users through a structured workflow for co-authoring documentation. Use when user wants to write documentation, proposals, technical s… | anthropic ↗ |
 | [`employment-contract-templates`](skills/wshobson/employment-contract-templates) | Create employment contracts, offer letters, and HR policy documents following legal best practices. Use when drafting employment agreements,… | wshobson |
 | [`lead-research-assistant`](https://github.com/ComposioHQ/awesome-claude-skills/tree/be2a406907db/lead-research-assistant) | Identifies high-quality leads for your product or service by analyzing your business, searching for target companies, and providing actionab… | composio ↗ |
 | [`lora-qlora-recipes`](skills/wshobson/lora-qlora-recipes) | Configure LoRA and QLoRA supervised fine-tuning with current best-practice hyperparameters. Use when writing or reviewing a LoRA/QLoRA train… | wshobson |
@@ -179,7 +179,7 @@
 | Skill | What it does | Source |
 |---|---|---|
 | [`canvas-design`](skills/anthropic/canvas-design) | Create beautiful visual art in .png and .pdf documents using design philosophy. You should use this skill when the user asks to create a pos… | anthropic |
-| [`design`](skills/ui-ux-pro-max/design) | Comprehensive design skill: brand identity, design tokens, UI styling, logo generation (55 styles, Gemini, Atlas Cloud, or MuAPI AI), corpor… | ui-ux-pro-max |
+| [`design`](skills/ui-ux-pro-max/design) | Comprehensive design skill: brand identity, design tokens, UI styling, logo generation (55 styles, Gemini, Atlas Cloud, MuAPI, or UberLLM AI… | ui-ux-pro-max |
 | [`design-system`](skills/ui-ux-pro-max/design-system) | Token architecture, component specifications, and slide generation. Three-layer tokens (primitive→semantic→component), CSS variables, spacin… | ui-ux-pro-max |
 | [`docx`](skills/anthropic/docx) | Use this skill whenever the user wants to create, read, edit, or manipulate Word documents (.docx files) or Word templates (.dotx files). Tr… | anthropic |
 | [`docx`](https://github.com/tfriedel/claude-office-skills/tree/d4241e43b60e/public/docx) | Comprehensive document creation, editing, and analysis with support for tracked changes, comments, formatting preservation, and text extract… | office-skills ↗ |
