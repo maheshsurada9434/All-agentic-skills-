@@ -1,4 +1,4 @@
 # Source
 
-This skill is a copy of [wshobson/agents/plugins/llm-finetuning/skills/vision-sft](https://github.com/wshobson/agents/tree/9c61ab243def/plugins/llm-finetuning/skills/vision-sft) (MIT).
+This skill is a copy of [wshobson/agents/plugins/llm-finetuning/skills/vision-sft](https://github.com/wshobson/agents/tree/1eecf4b58eb3/plugins/llm-finetuning/skills/vision-sft) (MIT).
 Copied by the All Agentic Skills weekly sync. All credit goes to the original authors.

@@ -1,4 +1,4 @@
 # Source
 
-This skill is a copy of [nextlevelbuilder/ui-ux-pro-max-skill/.claude/skills/banner-design](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill/tree/e59ff376a41f/.claude/skills/banner-design) (MIT).
+This skill is a copy of [nextlevelbuilder/ui-ux-pro-max-skill/.claude/skills/banner-design](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill/tree/7e935ad920b3/.claude/skills/banner-design) (MIT).
 Copied by the All Agentic Skills weekly sync. All credit goes to the original authors.
