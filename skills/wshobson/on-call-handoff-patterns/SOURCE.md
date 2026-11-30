@@ -1,4 +1,4 @@
 # Source
 
-This skill is a copy of [wshobson/agents/plugins/incident-response/skills/on-call-handoff-patterns](https://github.com/wshobson/agents/tree/1eecf4b58eb3/plugins/incident-response/skills/on-call-handoff-patterns) (MIT).
+This skill is a copy of [wshobson/agents/plugins/incident-response/skills/on-call-handoff-patterns](https://github.com/wshobson/agents/tree/c96b5f6552db/plugins/incident-response/skills/on-call-handoff-patterns) (MIT).
 Copied by the All Agentic Skills weekly sync. All credit goes to the original authors.
