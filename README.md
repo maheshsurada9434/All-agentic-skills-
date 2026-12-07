@@ -37,7 +37,7 @@ By default skills go to `~/.claude/skills`. Use `--project` for `./.claude/skill
 ## 📚 Catalog
 
 <!-- CATALOG:START -->
-**273 skills** from 10 collections, 244 of them copied here and ready to install. Last synced 2026-11-30.
+**275 skills** from 10 collections, 246 of them copied here and ready to install. Last synced 2026-12-07.
 
 | Collection | Skills | In this repo | Licence |
 |---|---:|---:|---|
@@ -49,7 +49,7 @@ By default skills go to `~/.claude/skills`. Use `--project` for `./.claude/skill
 | [Claude Office Skills](https://github.com/tfriedel/claude-office-skills) | 4 | 0 | per skill |
 | [Karpathy coding guidelines](https://github.com/forrestchang/andrej-karpathy-skills) | 1 | 0 | per skill |
 | [Composio awesome-claude-skills](https://github.com/ComposioHQ/awesome-claude-skills) | 27 | 4 | per skill |
-| [REA: Reverse Engineer Anything](https://github.com/morluto/rea) | 5 | 5 | MIT |
+| [REA: Reverse Engineer Anything](https://github.com/morluto/rea) | 7 | 7 | MIT |
 | [Ponytail by Dietrich Gebert](https://github.com/DietrichGebert/ponytail) | 6 | 6 | MIT |
 
 **[Full skill list by category →](CATALOG.md)**

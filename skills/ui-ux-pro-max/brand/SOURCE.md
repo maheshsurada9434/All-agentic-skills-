@@ -1,4 +1,4 @@
 # Source
 
-This skill is a copy of [nextlevelbuilder/ui-ux-pro-max-skill/.claude/skills/brand](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill/tree/8dcc92c1970f/.claude/skills/brand) (MIT).
+This skill is a copy of [nextlevelbuilder/ui-ux-pro-max-skill/.claude/skills/brand](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill/tree/ad81b313fe97/.claude/skills/brand) (MIT).
 Copied by the All Agentic Skills weekly sync. All credit goes to the original authors.

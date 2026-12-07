@@ -1,4 +1,4 @@
 # Source
 
-This skill is a copy of [wshobson/agents/plugins/blockchain-web3/skills/web3-testing](https://github.com/wshobson/agents/tree/c96b5f6552db/plugins/blockchain-web3/skills/web3-testing) (MIT).
+This skill is a copy of [wshobson/agents/plugins/blockchain-web3/skills/web3-testing](https://github.com/wshobson/agents/tree/e66c24f24d47/plugins/blockchain-web3/skills/web3-testing) (MIT).
 Copied by the All Agentic Skills weekly sync. All credit goes to the original authors.

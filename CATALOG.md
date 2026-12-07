@@ -7,7 +7,7 @@
 | [`competitive-landscape`](skills/wshobson/competitive-landscape) | Analyze competition, identify differentiation opportunities, and develop winning market positioning strategies using Porter's Five Forces, B… | wshobson |
 | [`content-research-writer`](https://github.com/ComposioHQ/awesome-claude-skills/tree/be2a406907db/content-research-writer) | Assists in writing high-quality content by conducting research, adding citations, improving hooks, iterating on outlines, and providing real… | composio ↗ |
 | [`defi-protocol-templates`](skills/wshobson/defi-protocol-templates) | Implement DeFi protocols with production-ready templates for staking, AMMs, governance, and flash loans. Use when building decentralized fin… | wshobson |
-| [`doc-coauthoring`](https://github.com/anthropics/skills/tree/e4bb5d960d87/skills/doc-coauthoring) | Guide users through a structured workflow for co-authoring documentation. Use when user wants to write documentation, proposals, technical s… | anthropic ↗ |
+| [`doc-coauthoring`](https://github.com/anthropics/skills/tree/c82f95bc9d46/skills/doc-coauthoring) | Guide users through a structured workflow for co-authoring documentation. Use when user wants to write documentation, proposals, technical s… | anthropic ↗ |
 | [`employment-contract-templates`](skills/wshobson/employment-contract-templates) | Create employment contracts, offer letters, and HR policy documents following legal best practices. Use when drafting employment agreements,… | wshobson |
 | [`lead-research-assistant`](https://github.com/ComposioHQ/awesome-claude-skills/tree/be2a406907db/lead-research-assistant) | Identifies high-quality leads for your product or service by analyzing your business, searching for target companies, and providing actionab… | composio ↗ |
 | [`lora-qlora-recipes`](skills/wshobson/lora-qlora-recipes) | Configure LoRA and QLoRA supervised fine-tuning with current best-practice hyperparameters. Use when writing or reviewing a LoRA/QLoRA train… | wshobson |
@@ -263,7 +263,7 @@
 
 </details>
 
-<details><summary><b>Other</b> (35)</summary>
+<details><summary><b>Other</b> (37)</summary>
 
 | Skill | What it does | Source |
 |---|---|---|
@@ -292,6 +292,8 @@
 | [`ponytail-help`](skills/ponytail/ponytail-help) | Quick reference for ponytail levels, skills and commands. One-shot display. Use for /ponytail-help, "ponytail help", "how do I use ponytail"… | ponytail |
 | [`projection-patterns`](skills/wshobson/projection-patterns) | Build read models and projections from event streams. Use when implementing CQRS read sides, building materialized views, or optimizing quer… | wshobson |
 | [`raffle-winner-picker`](https://github.com/ComposioHQ/awesome-claude-skills/tree/be2a406907db/raffle-winner-picker) | Picks random winners from lists, spreadsheets, or Google Sheets for giveaways, raffles, and contests. Ensures fair, unbiased selection with … | composio ↗ |
+| [`rea-artifact-format`](skills/rea/rea-artifact-format) | Add or change a file format that inspect_artifact recognizes and extract_artifact extracts, such as a firmware image, ROM or compiled progra… | rea |
+| [`rea-bug-fix`](skills/rea/rea-bug-fix) | Fix a reproduced REA defect at its owning boundary; use when a tool, contract, recovery, lifecycle, or result is wrong, not for new features… | rea |
 | [`scan`](skills/wshobson/scan) | Scans the codebase to generate project-doc.md and AGENTS.md. Use when bootstrapping a new agent-driven repo, refreshing project documentatio… | wshobson |
 | [`session-guard`](skills/wshobson/session-guard) | Use when working on complex multi-step tasks, when a session is getting long (40+ tool calls), when the agent starts ignoring rules it follo… | wshobson |
 | [`skill-creator`](skills/composio/skill-creator) | Guide for creating effective skills. This skill should be used when users want to create a new skill (or update an existing skill) that exte… | composio |
