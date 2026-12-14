@@ -37,7 +37,7 @@ By default skills go to `~/.claude/skills`. Use `--project` for `./.claude/skill
 ## 📚 Catalog
 
 <!-- CATALOG:START -->
-**275 skills** from 10 collections, 246 of them copied here and ready to install. Last synced 2026-12-07.
+**277 skills** from 10 collections, 248 of them copied here and ready to install. Last synced 2026-12-14.
 
 | Collection | Skills | In this repo | Licence |
 |---|---:|---:|---|
@@ -45,12 +45,12 @@ By default skills go to `~/.claude/skills`. Use `--project` for `./.claude/skill
 | [Anthropic (official)](https://github.com/anthropics/skills) | 19 | 18 | per skill |
 | [Superpowers by Jesse Vincent](https://github.com/obra/superpowers) | 15 | 15 | MIT |
 | [UI/UX Pro Max](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill) | 7 | 7 | MIT |
-| [wshobson/agents plugin skills](https://github.com/wshobson/agents) | 185 | 185 | MIT |
+| [wshobson/agents plugin skills](https://github.com/wshobson/agents) | 186 | 186 | MIT |
 | [Claude Office Skills](https://github.com/tfriedel/claude-office-skills) | 4 | 0 | per skill |
 | [Karpathy coding guidelines](https://github.com/forrestchang/andrej-karpathy-skills) | 1 | 0 | per skill |
 | [Composio awesome-claude-skills](https://github.com/ComposioHQ/awesome-claude-skills) | 27 | 4 | per skill |
 | [REA: Reverse Engineer Anything](https://github.com/morluto/rea) | 7 | 7 | MIT |
-| [Ponytail by Dietrich Gebert](https://github.com/DietrichGebert/ponytail) | 6 | 6 | MIT |
+| [Ponytail by Dietrich Gebert](https://github.com/DietrichGebert/ponytail) | 7 | 7 | MIT |
 
 **[Full skill list by category →](CATALOG.md)**
 

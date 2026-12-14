@@ -1,4 +1,4 @@
 # Source
 
-This skill is a copy of [wshobson/agents/plugins/cloud-infrastructure/skills/service-mesh-observability](https://github.com/wshobson/agents/tree/e66c24f24d47/plugins/cloud-infrastructure/skills/service-mesh-observability) (MIT).
+This skill is a copy of [wshobson/agents/plugins/cloud-infrastructure/skills/service-mesh-observability](https://github.com/wshobson/agents/tree/ec7a90c03fcb/plugins/cloud-infrastructure/skills/service-mesh-observability) (MIT).
 Copied by the All Agentic Skills weekly sync. All credit goes to the original authors.

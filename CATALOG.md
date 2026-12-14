@@ -17,7 +17,7 @@
 
 </details>
 
-<details><summary><b>Coding workflow</b> (46)</summary>
+<details><summary><b>Coding workflow</b> (47)</summary>
 
 | Skill | What it does | Source |
 |---|---|---|
@@ -59,6 +59,7 @@
 | [`rust-async-patterns`](skills/wshobson/rust-async-patterns) | Master Rust async programming with Tokio, async traits, error handling, and concurrent patterns. Use when building async Rust applications, … | wshobson |
 | [`saga-orchestration`](skills/wshobson/saga-orchestration) | Implement saga patterns for distributed transactions and cross-aggregate workflows. Use this skill when implementing distributed transaction… | wshobson |
 | [`service-mesh-observability`](skills/wshobson/service-mesh-observability) | Implement comprehensive observability for service meshes including distributed tracing, metrics, and visualization. Use when setting up mesh… | wshobson |
+| [`shot-sheet-qc`](skills/wshobson/shot-sheet-qc) | Use when producing a rendered video that has to match a plan — a narrated documentary, explainer, or demo built in Remotion or any MP4 pipel… | wshobson |
 | [`spark-memory-thermal-ops`](skills/wshobson/spark-memory-thermal-ops) | Manage unified memory and thermals during long-running ML jobs on NVIDIA DGX Spark. Use when planning memory headroom for a training run on … | wshobson |
 | [`spark-optimization`](skills/wshobson/spark-optimization) | Optimize Apache Spark jobs with partitioning, caching, shuffle optimization, and memory tuning. Use when improving Spark performance, debugg… | wshobson |
 | [`sql-optimization-patterns`](skills/wshobson/sql-optimization-patterns) | Master SQL query optimization, indexing strategies, and EXPLAIN analysis to dramatically improve database performance and eliminate slow que… | wshobson |
@@ -330,7 +331,7 @@
 
 </details>
 
-<details><summary><b>Testing & QA</b> (22)</summary>
+<details><summary><b>Testing & QA</b> (23)</summary>
 
 | Skill | What it does | Source |
 |---|---|---|
@@ -346,6 +347,7 @@
 | [`gitlab-ci-patterns`](skills/wshobson/gitlab-ci-patterns) | Build GitLab CI/CD pipelines with multi-stage workflows, caching, and distributed runners for scalable automation. Use when implementing Git… | wshobson |
 | [`javascript-testing-patterns`](skills/wshobson/javascript-testing-patterns) | Implement comprehensive testing strategies using Jest, Vitest, and Testing Library for unit tests, integration tests, and end-to-end testing… | wshobson |
 | [`llm-evaluation`](skills/wshobson/llm-evaluation) | Implement comprehensive evaluation strategies for LLM applications using automated metrics, human feedback, and benchmarking. Use when testi… | wshobson |
+| [`ponytail-task-to-pr`](skills/ponytail/ponytail-task-to-pr) | Turns a task into a GitHub PR, then reviews and fixes it until nothing is left: worktree, branch, code, tests, PR, and up to 10 review round… | ponytail |
 | [`python-testing-patterns`](skills/wshobson/python-testing-patterns) | Implement comprehensive testing strategies with pytest, fixtures, mocking, and test-driven development. Use when writing Python tests, setti… | wshobson |
 | [`quantized-export`](skills/wshobson/quantized-export) | Export a promoted fine-tuned model in the right deployment format — merged safetensors, LoRA-only, GGUF with imatrix, or FP8. Use after a ch… | wshobson |
 | [`rea-ci-tests-audit`](skills/rea/rea-ci-tests-audit) | Audit REA CI and test suites for correctness, fixture drift, false passes, and measured performance; use for suite or workflow investigation… | rea |

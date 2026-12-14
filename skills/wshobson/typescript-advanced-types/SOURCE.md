@@ -1,4 +1,4 @@
 # Source
 
-This skill is a copy of [wshobson/agents/plugins/javascript-typescript/skills/typescript-advanced-types](https://github.com/wshobson/agents/tree/e66c24f24d47/plugins/javascript-typescript/skills/typescript-advanced-types) (MIT).
+This skill is a copy of [wshobson/agents/plugins/javascript-typescript/skills/typescript-advanced-types](https://github.com/wshobson/agents/tree/ec7a90c03fcb/plugins/javascript-typescript/skills/typescript-advanced-types) (MIT).
 Copied by the All Agentic Skills weekly sync. All credit goes to the original authors.
