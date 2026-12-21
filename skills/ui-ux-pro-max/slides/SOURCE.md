@@ -1,4 +1,4 @@
 # Source
 
-This skill is a copy of [nextlevelbuilder/ui-ux-pro-max-skill/.claude/skills/slides](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill/tree/8b1c52645dde/.claude/skills/slides) (MIT).
+This skill is a copy of [nextlevelbuilder/ui-ux-pro-max-skill/.claude/skills/slides](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill/tree/3e3f09bd454a/.claude/skills/slides) (MIT).
 Copied by the All Agentic Skills weekly sync. All credit goes to the original authors.

@@ -37,7 +37,7 @@ By default skills go to `~/.claude/skills`. Use `--project` for `./.claude/skill
 ## 📚 Catalog
 
 <!-- CATALOG:START -->
-**277 skills** from 10 collections, 248 of them copied here and ready to install. Last synced 2026-12-14.
+**277 skills** from 10 collections, 248 of them copied here and ready to install. Last synced 2026-12-21.
 
 | Collection | Skills | In this repo | Licence |
 |---|---:|---:|---|

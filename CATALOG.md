@@ -180,7 +180,7 @@
 | Skill | What it does | Source |
 |---|---|---|
 | [`canvas-design`](skills/anthropic/canvas-design) | Create beautiful visual art in .png and .pdf documents using design philosophy. You should use this skill when the user asks to create a pos… | anthropic |
-| [`design`](skills/ui-ux-pro-max/design) | Comprehensive design skill: brand identity, design tokens, UI styling, logo generation (55 styles, Gemini, Atlas Cloud, MuAPI, or UberLLM AI… | ui-ux-pro-max |
+| [`design`](skills/ui-ux-pro-max/design) | Comprehensive design skill: brand identity, design tokens, UI styling, logo generation (55 styles, Gemini, Atlas Cloud, MuAPI, or MartLLM AI… | ui-ux-pro-max |
 | [`design-system`](skills/ui-ux-pro-max/design-system) | Token architecture, component specifications, and slide generation. Three-layer tokens (primitive→semantic→component), CSS variables, spacin… | ui-ux-pro-max |
 | [`docx`](skills/anthropic/docx) | Use this skill whenever the user wants to create, read, edit, or manipulate Word documents (.docx files) or Word templates (.dotx files). Tr… | anthropic |
 | [`docx`](https://github.com/tfriedel/claude-office-skills/tree/d4241e43b60e/public/docx) | Comprehensive document creation, editing, and analysis with support for tracked changes, comments, formatting preservation, and text extract… | office-skills ↗ |
@@ -240,7 +240,7 @@
 | [`python-type-safety`](skills/wshobson/python-type-safety) | Python type safety with type hints, generics, protocols, and strict type checking. Use when adding type annotations, implementing generic cl… | wshobson |
 | [`react-modernization`](skills/wshobson/react-modernization) | Upgrade React applications to latest versions, migrate from class components to hooks, and adopt concurrent features. Use when modernizing R… | wshobson |
 | [`react-state-management`](skills/wshobson/react-state-management) | Master modern React state management with Redux Toolkit, Zustand, Jotai, and React Query. Use when setting up global state, managing server … | wshobson |
-| [`reverse-engineer-anything`](skills/rea/reverse-engineer-anything) | Reverse engineer native, managed, Electron/JavaScript, packaged, firmware, and browser targets with REA, and build agent environments (Agent… | rea |
+| [`reverse-engineer-anything`](skills/rea/reverse-engineer-anything) | Reverse engineer native, JVM, managed, Electron/JavaScript, packaged, firmware, and browser targets with REA, and build agent environments (… | rea |
 | [`social-evidence-research`](skills/wshobson/social-evidence-research) | Research public discussion on social platforms and keep every report claim tied to the source material that supports it. Use when researchin… | wshobson |
 | [`typescript-advanced-types`](skills/wshobson/typescript-advanced-types) | Master TypeScript's advanced type system including generics, conditional types, mapped types, template literals, and utility types for build… | wshobson |
 | [`uv-package-manager`](skills/wshobson/uv-package-manager) | Master the uv package manager for fast Python dependency management, virtual environments, and modern Python project workflows. Use when set… | wshobson |
